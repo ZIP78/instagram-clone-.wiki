@@ -24,12 +24,13 @@
 + `DELETE /api/photos/:id` - remove a photo
 
 ### `likes`
-+ `POST /api/likes/:photo_id/likes` - like a photo
-+ `DELETE /api/likes/:photo_id/likes` - unlike a photo
++ `POST /api/photos/:photo_id/likes` - like a photo
++ `DELETE /api/photos/:photo_id/like_id` - unlike a photo
 
 ### `comments`
-+ `POST /api/comments/:photo_id/comments` - post a comment 
-+ `DELETE /api/comments/:photo_id/comments` - delete a comment 
++ `POST /api/photos/:photo_id/comments` - post a comment 
++ `PATCH /api/photos/:photo_id/comment_id` - update a comment 
++ `DELETE /api/comments/:photo_id/comment_id` - delete a comment 
 
 ### `follows`
 + `POST /api/users/:user_id` - follow a profile
