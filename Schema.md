@@ -28,7 +28,7 @@
 | `updated_at`         | datetime  | not null                       |
 
 + `user_id` references `users`
-+ index on `author_id`
++ index on `user_id`
 
 ## `likes`
 | column name       | data type | details                                |
@@ -48,6 +48,7 @@
 |:------------------|:---------:|:---------------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `user_id`         | integer   | not null, indexed, foreign key         |
+| `comment`         | body      | not null                               |
 | `photo_id`        | integer   | not null, indexed, foreign key         |      
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
@@ -60,11 +61,11 @@
 | column name       | data type | details                                |
 |:------------------|:---------:|:---------------------------------------|
 | `id`              | integer   | not null, primary key                  |
-| `user_id`         | integer   | not null, indexed, foreign key, unique |
+| `followee_Id`     | integer   | not null, indexed, foreign key, unique |
 | `follower_id`     | integer   | not null, indexed, foreign key, unique |    
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
 
-+ `user_id` references `users`  
++ `followee_Id` references `users`  
 + `photo_id` references `photos`
-+ index on `[:user_id, :follower_id], unique: true`
++ index on `[:followee_Id, :follower_id], unique: true`
