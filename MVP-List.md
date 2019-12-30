@@ -6,7 +6,7 @@
 - Users can sign up, login, and logout
 - Smooth, bug-free navigation
 
-**3. Post videos**
+**3. Post images or videos**
 - Users will be able to post funny video clips
 - Users will be able to remove the videos
 
