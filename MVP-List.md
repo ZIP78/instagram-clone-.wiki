@@ -1,31 +1,31 @@
 ## MVP Checklist Format
 
-1. New account creation, login, and guest/demo login
-1. A production README (NB: check out the sample [production
-   README][production-readme])
-1. Hosting on Heroku
-1. Feature 1
+**1. Hosting on Heroku**
 
-- Adequate styling
+**2. New account creation, login**
+- Users can sign up, login, and logout
 - Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
 
-1. Feature 2
+**3. Post videos**
+- Users will be able to post funny video clips
+- Users will be able to remove the videos
 
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
+**4. Likes**
+- Users will be able to like and unlike as they please.
+- They will not be able to like the same video multiple times.
 
-1. Feature 3
+**5. Comments**
+- Users will able to leave comments 
+- They will be able to leave multiple comments on the same content.
 
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
+**6. Following & Photo feed**
+- Users will be able to follow others
+- They will be allowed to see the content of the people they are following 
 
-1. Feature 4
+**7. View the user's profile**
+- The user will be able to see their own profile along with their posts
 
-- Adequate styling
-- Smooth, bug-free navigation
-- Adequate and appropriate seeds to demonstrate the feature
+**8. Save**
+- User will be able to save content to watch later
 
-[production-readme]: production-readme
+**9. production-readme**
