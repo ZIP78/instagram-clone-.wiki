@@ -18,11 +18,11 @@
 + index on `last_name`
 + index on `session_token, unique: true`
   
-## `photos`
+## `posts`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `image_url`          | string    | not null                       |
+| `body`               | text      |  not null                      |
 | `user_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -35,13 +35,13 @@
 |:------------------|:---------:|:---------------------------------------|
 | `id`              | integer   | not null, primary key                  |
 | `user_id`         | integer   | not null, indexed, foreign key, unique |
-| `photo_id`        | integer   | not null, indexed, foreign key, unique |      
+| `post_id`         | integer   | not null, indexed, foreign key, unique |      
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
 
 + `user_id` references `users`  
-+ `photo_id` references `photos`
-+ index on `[:photo_id, :user_id], unique: true`
++ `post_id` references `posts`
++ index on `[:post_id, :user_id], unique: true`
 
 ## `comments`
 | column name       | data type | details                                |
@@ -49,12 +49,12 @@
 | `id`              | integer   | not null, primary key                  |
 | `user_id`         | integer   | not null, indexed, foreign key         |
 | `comment`         | body      | not null                               |
-| `photo_id`        | integer   | not null, indexed, foreign key         |      
+| `post_id`         | integer   | not null, indexed, foreign key          |       
 | `created_at`      | datetime  | not null                               |
 | `updated_at`      | datetime  | not null                               |
 
 + `user_id` references `users`  
-+ `photo_id` references `photos`
++ `post_id` references `posts`
 + index on `[:photo_id, :user_id]`
 
 ## `following`
@@ -67,5 +67,5 @@
 | `updated_at`      | datetime  | not null                               |
 
 + `followee_Id` references `users`  
-+ `photo_id` references `photos`
++ `post_id` references `posts`
 + index on `[:followee_Id, :follower_id], unique: true`
