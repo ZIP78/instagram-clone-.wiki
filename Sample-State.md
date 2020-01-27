@@ -17,7 +17,7 @@
         following: 400 
       }
     },
-    photos: {
+    posts: {
       5: {
         id: 5,
         likeId: [1, 2] 
