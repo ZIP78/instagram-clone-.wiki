@@ -22,18 +22,18 @@
         id: 5,
         likeId: [1, 2] 
         imageUrl: "http://i.imgur.com/vT1fz7p.png",
-        authorId: 2,
+        userId: 2,
       },
       10: {
         id: 10,
         likeId: [2]
         body: "https://i.etsystatic.com/14237122/r/il/b9fd93/1925381125/il_570xN.1925381125_amxx.jpg",
-        authorId: 1,
+        userId: 1,
       },
       3: {
         id: 3,
         body: "https://live.staticflickr.com/1677/25516870316_9077d4ac0b_b.jpg",
-        authorId: 1,
+        userId: 1,
       }
     },
     likes: {
