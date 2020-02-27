@@ -25,7 +25,4 @@
 **7. View the user's profile**
 - The user will be able to see their own profile along with their posts
 
-**8. Save**
-- User will be able to save content to watch later
-
 **9. production-readme**
